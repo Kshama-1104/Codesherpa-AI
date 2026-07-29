@@ -39,7 +39,7 @@ https://codesherpa-ai-3.onrender.com/health
 
 ## GitHub Repository
 
-https://github.com/gagandeepsingh76/Codesherpa-ai
+https://github.com/Kshama-1104/Codesherpa-AI
 
 ---
 
@@ -286,7 +286,7 @@ PYTHON_ENV=production
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/gagandeepsingh76/Codesherpa-ai.git
+git clone https://github.com/Kshama-1104/Codesherpa-AI.git
 cd Codesherpa-ai
 ```
 
@@ -385,7 +385,7 @@ docker compose up --build
 
 # Author
 
-## Gagandeep Singh
+## Kshama Mishra
 
 - Student Research Associate Intern at IIT Kanpur
 
